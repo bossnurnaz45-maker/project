@@ -1,0 +1,189 @@
+[
+    {
+        "id": 101,
+        "category": "Вывоз мусора",
+        "address": "ул. Абая, 45",
+        "status": "В работе",
+        "created_at": "2025-11-01",
+        "description": "Не вывезен мусор с контейнерной площадки",
+        "latitude": 53.2205,
+        "longitude": 63.6283,
+        "photo": "/pictures/мусор переполнен.jpg"
+    },
+    {
+        "id": 102,
+        "category": "Освещение улиц",
+        "address": "пр. Аль-Фараби, 10",
+        "status": "Решено",
+        "created_at": "2025-10-28",
+        "description": "Не горит фонарь во дворе",
+        "latitude": 53.2156,
+        "longitude": 63.6209,
+        "photo": "/pictures/фонарь во дворе.jpg"
+    },
+    {
+        "id": 103,
+        "category": "Дороги",
+        "address": "ул. Тауелсиздик, 12",
+        "status": "В работе",
+        "created_at": "2025-11-02",
+        "description": "Глубокая яма на проезжей части",
+        "latitude": 53.2231,
+        "longitude": 63.6310,
+        "photo": "/pictures/яма.jpg"
+    },
+    {
+        "id": 104,
+        "category": "Благоустройство",
+        "address": "ул. Сатпаева, 88",
+        "status": "Решено",
+        "created_at": "2025-10-25",
+        "description": "Сломана скамейка во дворе",
+        "latitude": 53.2184,
+        "longitude": 63.6267,
+        "photo": "/pictures/фонарь во дворе.jpg"
+    },
+    {
+        "id": 105,
+        "category": "Вывоз мусора",
+        "address": "ул. Пушкина, 19",
+        "status": "Отклонено",
+        "created_at": "2025-10-30",
+        "description": "Переполнен мусорный бак возле подъезда",
+        "latitude": 53.2149,
+        "longitude": 63.6195,
+        "photo": "/pictures/мусор переполнен.jpg"
+    },
+    {
+        "id": 106,
+        "category": "Освещение улиц",
+        "address": "мкр. Восточный, 3",
+        "status": "В работе",
+        "created_at": "2025-11-03",
+        "description": "Не работает уличное освещение вдоль дороги",
+        "latitude": 53.2262,
+        "longitude": 63.6354,
+        "photo": "/pictures/не горит свет.jpg"
+    },
+    {
+        "id": 107,
+        "category": "Дороги",
+        "address": "ул. Гагарина, 54",
+        "status": "Решено",
+        "created_at": "2025-10-20",
+        "description": "Стерта дорожная разметка",
+        "latitude": 53.2190,
+        "longitude": 63.6232,
+        "photo": "/pictures/стерта дорож.jpg"
+    },
+    {
+        "id": 108,
+        "category": "ЖКХ",
+        "address": "ул. Кунаева, 7",
+        "status": "В работе",
+        "created_at": "2025-11-01",
+        "description": "Протекает труба в подвале",
+        "latitude": 53.2176,
+        "longitude": 63.6218,
+        "photo": "/pictures/труба.jpg"
+    },
+    {
+        "id": 110,
+        "category": "Парки и скверы",
+        "address": "парк Победы",
+        "status": "В работе",
+        "created_at": "2025-11-04",
+        "description": "Повреждена детская горка",
+        "latitude": 53.2248,
+        "longitude": 63.6336,
+        "photo": "/pictures/слом детс.jpg"
+    },
+    {
+        "id": 111,
+        "category": "Освещение улиц",
+        "address": "ул. Ауэзова, 102",
+        "status": "Решено",
+        "created_at": "2025-10-22",
+        "description": "Мигает фонарь возле дома",
+        "latitude": 53.2162,
+        "longitude": 63.6189,
+        "photo": "/pictures/мигает фонарь.jpg"
+    },
+    {
+        "id": 112,
+        "category": "Дороги",
+        "address": "ул. Мәңгілік Ел, 5",
+        "status": "В работе",
+        "created_at": "2025-11-05",
+        "description": "Отсутствует дорожный знак",
+        "latitude": 53.2274,
+        "longitude": 63.6372,
+        "photo": "/pictures/отс дорож знак.jpg"
+    },
+    {
+        "id": 113,
+        "category": "Вывоз мусора",
+        "address": "ул. Ломоносова, 33",
+        "status": "Решено",
+        "created_at": "2025-10-27",
+        "description": "Мусор вывезен с опозданием",
+        "latitude": 53.2138,
+        "longitude": 63.6174,
+        "photo": "/pictures/мусор переполнен.jpg"
+    },
+    {
+        "id": 115,
+        "category": "Благоустройство",
+        "address": "ул. Шевченко, 60",
+        "status": "В работе",
+        "created_at": "2025-11-02",
+        "description": "Не убран строительный мусор",
+        "latitude": 53.2188,
+        "longitude": 63.6224,
+        "photo": "/pictures/строи мусор.jpg"
+    },
+    {
+        "id": 116,
+        "category": "Парки и скверы",
+        "address": "сквер Молодежный",
+        "status": "Решено",
+        "created_at": "2025-10-23",
+        "description": "Заменены сломанные урны",
+        "latitude": 53.2256,
+        "longitude": 63.6341,
+        "photo": "/pictures/урны.jpg"
+    },
+    {
+        "id": 118,
+        "category": "Дороги",
+        "address": "ул. Керей и Жанибек хандар, 21",
+        "status": "В работе",
+        "created_at": "2025-11-06",
+        "description": "Разбитый бордюр вдоль тротуара",
+        "latitude": 53.2289,
+        "longitude": 63.6390,
+        "photo": "/pictures/бордюр.jpg"
+    },
+    {
+        "id": 119,
+        "category": "ЖКХ",
+        "address": "ул. Байтурсынова, 48",
+        "status": "Решено",
+        "created_at": "2025-10-24",
+        "description": "Восстановлено отопление в подъезде",
+        "latitude": 53.2171,
+        "longitude": 63.6201,
+        "photo": "/pictures/труба.jpg"
+    },
+    {
+        "id": 120,
+        "category": "Вывоз мусора",
+        "address": "ул. Достык, 77",
+        "status": "В работе",
+        "created_at": "2025-11-07",
+        "description": "Мусор не вывозится более двух дней",
+        "latitude": 53.2226,
+        "longitude": 63.6305,
+        "photo": "/pictures/строи мусор.jpg"
+    }
+]

@@ -1,0 +1,50 @@
+.filters {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: white;
+  margin: 0 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  flex-wrap: wrap;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+  min-width: 200px;
+}
+
+.filter-group label {
+  font-weight: 500;
+  color: #2c3e50;
+  font-size: 14px;
+}
+
+.filter-group select,
+.filter-group input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.filter-group select:focus,
+.filter-group input:focus {
+  outline: none;
+  border-color: #2c3e50;
+}
+
+@media (max-width: 768px) {
+  .filters {
+    flex-direction: column;
+    margin: 0 10px;
+  }
+  
+  .filter-group {
+    min-width: 100%;
+  }
+}
